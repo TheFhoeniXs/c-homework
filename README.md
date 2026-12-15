@@ -3,7 +3,7 @@
 Solutions for C programming coursework (`c-homework`).
 
 <details>
-<summary><strong>Homework 3 (25/50)</strong></summary>
+<summary><strong>Homework 3 (25/25)</strong></summary>
 
 | Problem | Description | Status |
 | :--- | :--- | :---: |
